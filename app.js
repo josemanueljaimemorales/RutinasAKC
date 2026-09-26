@@ -24,8 +24,31 @@ showHome();
 
 function showHome(){
 screen.innerHTML = `
-<div class="button" onclick="showAthletes()">Rutinas</div>
-<div class="button" onclick="showObligatorios()">Obligatorios</div>
+<div class="homeTitle">
+  <div class="eyebrow">ÁGUILAS KC</div>
+  <h1>RUTINAS</h1>
+  <p>Gimnasia Artística Varonil</p>
+</div>
+
+<div class="homeMenu">
+  <div class="button homeCard routines" onclick="showAthletes()">
+    <span class="cardIcon">R</span>
+    <span class="cardText">
+      <strong>Rutinas</strong>
+      <small>Rutinas por atleta y aparato</small>
+    </span>
+    <span class="cardArrow">›</span>
+  </div>
+
+  <div class="button homeCard mandatory" onclick="showObligatorios()">
+    <span class="cardIcon">O</span>
+    <span class="cardText">
+      <strong>Obligatorios</strong>
+      <small>Elementos obligatorios por nivel</small>
+    </span>
+    <span class="cardArrow">›</span>
+  </div>
+</div>
 `;
 }
 
